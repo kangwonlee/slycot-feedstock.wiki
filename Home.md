@@ -1,4 +1,4 @@
-Welcome to the slycot-feedstock wiki!
+Welcome to the [slycot-feedstock](https://github.com/conda-forge/slycot-feedstock) wiki!
 I would need to learn more.
 
 * [ ] How does `conda-forge` work?
